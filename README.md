@@ -1,87 +1,236 @@
-# 🌫️ Foggy
-### Your files. Your privacy. Your control.
+ <p align="center">
+  <img src="assets/images/foggy-logo.png" alt="Foggy Logo" width="220"/>
+</p>
 
-**Foggy** is a privacy-focused file encryption application designed to help you protect sensitive data through strong encryption and a clean, intuitive experience.
-
-Your personal files deserve more than basic protection. Foggy gives you a way to encrypt and decrypt your data while keeping control in your own hands.
-
-No unnecessary complexity. No compromises on privacy. Just secure file protection.
+<h1 align="center">Foggy</h1>
 
 <p align="center">
-  <a href="https://github.com/N0CTURNEE/Foggy">
-    <img src="https://img.shields.io/github/stars/N0CTURNEE/Foggy?style=for-the-badge&logo=github&color=181717" alt="GitHub Stars">
+  <strong>Private. Secure. In Your Control.</strong>
+</p>
+
+<p align="center">
+  A privacy-focused file encryption and decryption application built with Flutter.
+  Protect your files with modern authenticated encryption and keep your data under your control.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-Framework-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-Language-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Encryption-AES--256--GCM-7B2CBF?style=for-the-badge" alt="AES-256-GCM"/>
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/N0CTURNEE/Foggy/stargazers">
+    <img src="https://img.shields.io/github/stars/N0CTURNEE/Foggy?style=social" alt="GitHub Stars"/>
   </a>
   <a href="https://github.com/N0CTURNEE/Foggy/network/members">
-    <img src="https://img.shields.io/github/forks/N0CTURNEE/Foggy?style=for-the-badge&logo=github&color=blue" alt="GitHub Forks">
+    <img src="https://img.shields.io/github/forks/N0CTURNEE/Foggy?style=social" alt="GitHub Forks"/>
   </a>
   <a href="https://github.com/N0CTURNEE/Foggy/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/N0CTURNEE/Foggy?style=for-the-badge&color=success" alt="License">
+    <img src="https://img.shields.io/github/license/N0CTURNEE/Foggy?style=flat-square" alt="License"/>
   </a>
-  <a href="https://flutter.dev">
-    <img src="https://img.shields.io/badge/Flutter-Powered-02569B?style=for-the-badge&logo=flutter" alt="Flutter">
+  <a href="https://github.com/N0CTURNEE/Foggy">
+    <img src="https://img.shields.io/github/last-commit/N0CTURNEE/Foggy?style=flat-square" alt="Last Commit"/>
   </a>
 </p>
 
 ---
 
-## ✨ Why Foggy?
+## Overview
 
-In a world where personal data is constantly exposed, protecting your files should be simple, reliable, and accessible.
+**Foggy** is a privacy-focused file encryption and decryption application designed to make protecting personal files simple, accessible, and reliable.
 
-Foggy is built around one principle:
+In a world where digital information is constantly shared, stored, and transferred, protecting sensitive files is more important than ever.
 
-> **Your privacy is not a feature. It's a right.**
+Foggy provides a straightforward environment where users can encrypt files, decrypt previously protected files, and manage their encryption activity through a clean and intuitive interface.
 
-Whether you're protecting personal documents, private notes, or sensitive files, Foggy aims to make data protection straightforward without sacrificing usability.
+Built with Flutter and powered by AES-256-GCM authenticated encryption, Foggy combines modern application development with a focus on data privacy and security.
 
-## 🚀 Key Features
+The goal is simple:
 
-- 🔐 **File Encryption** — Encrypt files to protect sensitive information.
-- 🔓 **File Decryption** — Restore encrypted files through the decryption workflow.
-- 🛡️ **Modern Cryptography** — Built around AES-256-GCM authenticated encryption.
-- 🧩 **Custom File Format** — Uses the `.foggy` encrypted file format.
-- 📜 **Encryption History** — Keep track of previous encryption and decryption activities.
-- 📂 **File Management** — Work with files through an intuitive interface.
-- 🎨 **Clean User Interface** — A focused experience designed for simplicity and usability.
-- 🔒 **Privacy-Focused Design** — Designed to keep file protection under your control.
+**Give users greater control over their files and make file protection easier to use.**
 
-## 🔐 Security & Privacy
+## Key Features
 
-Security is at the heart of Foggy.
+### 🔐 File Encryption
 
-The project uses authenticated encryption with AES-256-GCM, which provides:
+Protect your files by transforming readable data into encrypted content.
 
-- Confidentiality — protects the contents of encrypted files.
-- Integrity — detects unauthorized modifications.
-- Authentication — verifies the integrity and authenticity of encrypted data.
+- Encrypt supported files.
+- Generate protected encrypted output.
+- Use AES-256-GCM authenticated encryption.
+- Store encrypted files in the `.foggy` format.
 
-Foggy also includes a dedicated encrypted file format and documented format specifications.
+### 🔓 File Decryption
 
-**Important:** Encryption strength is only one part of overall security. Device security, key management, password strength, and safe backups remain important.
+Restore files that were previously encrypted with Foggy.
 
-For technical details, see:
+- Select encrypted `.foggy` files.
+- Provide the required decryption credentials.
+- Recover the original file content when authentication succeeds.
+- Preserve the original file workflow as much as possible.
 
-- [Security Documentation](SECURITY.md)
-- [Encrypted File Format](ENCRYPTED_FORMAT.md)
+### 🛡️ Authenticated Encryption
 
-To report a security vulnerability, please follow the instructions in `SECURITY.md`.
+Foggy uses AES-256-GCM, a modern authenticated encryption algorithm.
 
-## 🖥️ Built With
+This approach provides:
 
-Foggy is developed using modern technologies:
+- Confidentiality through encryption.
+- Integrity verification.
+- Authentication of encrypted data.
+- Detection of unauthorized modifications to encrypted content.
+
+### 📁 File Management
+
+Manage encrypted files and interact with your files through the application interface.
+
+### 🕘 Encryption History
+
+Keep track of encryption activity through the application's history functionality.
+
+### 🎨 User Interface
+
+Foggy is designed to provide a clear and accessible experience.
+
+- Clean application interface.
+- Straightforward encryption and decryption workflows.
+- Organized navigation.
+- Focus on usability and simplicity.
+
+### 🔒 Privacy-Focused Design
+
+Foggy is built around the idea that users should have control over their own data.
+
+Its core purpose is to make file protection accessible without unnecessary complexity.
+
+---
+
+## Application Screenshots
+
+Explore the Foggy interface and its main features.
+
+> Application screenshots will be added here.
+
+<p align="center">
+  <img src="screenshots/home.png" alt="Foggy Home Screen" width="240"/>
+  &nbsp;&nbsp;
+  <img src="screenshots/encryption.png" alt="Foggy Encryption Screen" width="240"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/decryption.png" alt="Foggy Decryption Screen" width="240"/>
+  &nbsp;&nbsp;
+  <img src="screenshots/history.png" alt="Foggy History Screen" width="240"/>
+</p>
+
+<p align="center">
+  <sub>More application previews will be added in future updates.</sub>
+</p>
+
+---
+
+## Security & Encryption
+
+Security is a fundamental part of Foggy.
+
+### AES-256-GCM
+
+Foggy uses **AES-256-GCM (Advanced Encryption Standard with a 256-bit key in Galois/Counter Mode)** for authenticated encryption.
+
+AES-GCM combines encryption and authentication, helping ensure that encrypted data cannot be silently modified without detection.
+
+| Security Property | Description |
+|---|---|
+| Encryption Algorithm | AES |
+| Key Size | 256 bits |
+| Encryption Mode | GCM |
+| Confidentiality | Encrypts file contents |
+| Integrity | Detects unauthorized modifications |
+| Authentication | Verifies encrypted data authenticity |
+| Encrypted Extension | `.foggy` |
+
+### Why AES-256-GCM?
+
+AES-256-GCM is widely used in modern security-sensitive applications because it provides both confidentiality and authentication.
+
+Unlike encryption modes that only transform data, authenticated encryption also helps detect tampering.
+
+### Important Security Considerations
+
+The security of encrypted files also depends on proper key and credential management.
+
+Users should:
+
+- Keep encryption passwords or credentials private.
+- Avoid sharing sensitive credentials.
+- Maintain secure backups of important files.
+- Protect access to their devices.
+- Never assume that encrypted files can be recovered without the required credentials.
+
+**Important:** Encryption does not replace secure device storage, backups, or responsible credential management.
+
+---
+
+## Technology Stack
+
+Foggy is built using modern technologies and tools.
 
 | Technology | Purpose |
 |---|---|
 | Flutter | Cross-platform application framework |
-| Dart | Application development |
-| AES-256-GCM | Authenticated encryption |
-| Gradle | Android build system |
+| Dart | Main programming language |
+| AES-256-GCM | Authenticated file encryption |
+| Android | Mobile application platform |
+| Git | Version control |
+| GitHub | Source code hosting |
 
-## 📸 Screenshots
+---
 
-Screenshots and application previews will be added here.
+## Project Structure
 
-## ⚙️ Getting Started
+The repository is organized around the Flutter application and its supporting resources.
+
+```text
+Foggy/
+│
+├── android/
+│   └── Android platform configuration
+│
+├── assets/
+│   ├── images/
+│   └── application resources
+│
+├── lib/
+│   ├── Application source code
+│   ├── Encryption functionality
+│   ├── Decryption functionality
+│   ├── File management
+│   └── User interface
+│
+├── test/
+│   └── Application tests
+│
+├── screenshots/
+│   └── Application screenshots
+│
+├── .gitignore
+├── pubspec.yaml
+├── README.md
+├── LICENSE
+├── CHANGES.md
+├── SECURITY.md
+└── ENCRYPTED_FORMAT.md
+```
+
+*The structure above is a high-level overview. Individual source files and directories may evolve as the project develops.*
+
+---
+
+## Getting Started
+
+Follow these steps to run Foggy locally.
 
 ### Prerequisites
 
@@ -89,104 +238,163 @@ Make sure you have the following installed:
 
 - [Flutter SDK](https://docs.flutter.dev/get-started/install)
 - [Dart SDK](https://dart.dev/get-dart)
-- [Android Studio](https://developer.android.com/studio) or another supported development environment
-- Git
+- [Android Studio](https://developer.android.com/studio) or another compatible development environment
+- Android device or emulator
 
-### Installation
-
-**1. Clone the repository**
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/N0CTURNEE/Foggy.git
 ```
 
-**2. Navigate to the project directory**
+### 2. Navigate to the Project Directory
 
 ```bash
 cd Foggy
 ```
 
-**3. Install dependencies**
+### 3. Install Dependencies
 
 ```bash
 flutter pub get
 ```
 
-**4. Run the application**
+### 4. Check Flutter Environment
+
+```bash
+flutter doctor
+```
+
+### 5. Run the Application
+
+Connect an Android device or start an emulator, then execute:
 
 ```bash
 flutter run
 ```
 
-## 🧪 Running Tests
+### 6. Build an APK
 
-Run the project's automated tests with:
+To generate a release APK:
+
+```bash
+flutter build apk --release
+```
+
+The generated APK can be found at:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+---
+
+## Testing
+
+Foggy includes a test directory for application testing.
+
+To run the available tests:
 
 ```bash
 flutter test
 ```
 
-## 📚 Documentation
+To analyze the project:
 
-Foggy includes additional documentation for developers and users:
+```bash
+flutter analyze
+```
+
+---
+
+## Documentation
+
+Additional project documentation is available in the repository:
 
 | Document | Description |
 |---|---|
-| [CHANGELOG](CHANGES.md) | Project changes and updates |
-| [Security](SECURITY.md) | Security-related information |
-| [Encrypted Format](ENCRYPTED_FORMAT.md) | Technical details of the `.foggy` format |
+| [CHANGES.md](CHANGES.md) | Project changes and updates |
+| [SECURITY.md](SECURITY.md) | Security-related information |
+| [ENCRYPTED_FORMAT.md](ENCRYPTED_FORMAT.md) | Encrypted file format documentation |
 
-## 🗺️ Roadmap
+---
 
-Foggy is an evolving project. Potential areas for future development include:
+## Roadmap
 
-- [ ] Expanded platform support
-- [ ] Improved encryption workflow
-- [ ] Enhanced file management experience
-- [ ] Additional security and usability improvements
-- [ ] More comprehensive documentation
-- [ ] Expanded automated test coverage
+Foggy is an evolving project. Potential areas of future development include:
 
-## 🤝 Contributing
+- [ ] Expanded application documentation.
+- [ ] Additional interface improvements.
+- [ ] More comprehensive automated tests.
+- [ ] Improved file management workflows.
+- [ ] Additional encryption-related usability improvements.
+- [ ] Expanded platform support where appropriate.
+- [ ] Further security reviews and refinements.
 
-Contributions, suggestions, and bug reports are welcome.
+*Roadmap items represent possible development directions and are not guarantees of upcoming releases.*
 
-If you'd like to contribute:
+---
+
+## Contributing
+
+Contributions, suggestions, and constructive feedback are welcome.
+
+If you would like to contribute:
 
 1. Fork the repository.
-2. Create a feature branch.
+2. Create a new branch.
 3. Make your changes.
-4. Run the available tests.
-5. Open a Pull Request with a clear description.
+4. Test your changes.
+5. Submit a Pull Request with a clear description.
 
-For significant changes, consider opening an issue first to discuss your ideas.
+For larger changes, consider opening an issue first to discuss the proposed improvement.
 
-## ⭐ Support the Project
+Please keep contributions focused, readable, and consistent with the project's security goals.
 
-If you find Foggy useful, consider giving the repository a **star** ⭐ on GitHub.
+---
 
-Your support helps the project reach more people and encourages further development.
+## Support the Project
+
+If you find Foggy useful, consider supporting its development.
+
+- ⭐ Give the repository a star.
+- 🐛 Report bugs and unexpected behavior.
+- 💡 Suggest improvements and new features.
+- 🔀 Contribute through Pull Requests.
+- 📢 Share the project with others who may find it useful.
 
 <p align="center">
-  <a href="https://github.com/N0CTURNEE/Foggy">
-    <img src="https://img.shields.io/badge/⭐_Star_Foggy_on_GitHub-Support_the_Project-181717?style=for-the-badge&logo=github" alt="Star Foggy">
+  <a href="https://github.com/N0CTURNEE/Foggy/stargazers">
+    <img src="https://img.shields.io/badge/⭐%20Star%20This%20Project-GitHub-181717?style=for-the-badge&logo=github" alt="Star Foggy"/>
   </a>
 </p>
 
-## 📄 License
+---
 
-Foggy is released under the **MIT License**.
+## License
 
-You are free to use, modify, distribute, and build upon this project in accordance with the license terms.
+Foggy is distributed under the **MIT License**.
 
-See the [LICENSE](LICENSE) file for details.
+See the [LICENSE](LICENSE) file for more information.
 
 ---
 
 <p align="center">
-  <strong>FOGGY</strong>
-  <br>
-  Privacy is yours. Keep it that way.
-  <br><br>
-  Made with ❤️ and Flutter.
+  <img src="assets/images/foggy-logo.png" alt="Foggy Logo" width="90"/>
+</p>
+
+<h3 align="center">Foggy</h3>
+
+<p align="center">
+  <strong>Your Files. Your Privacy. Your Control.</strong>
+</p>
+
+<p align="center">
+  Built with Flutter.
+</p>
+
+<p align="center">
+  <a href="https://github.com/N0CTURNEE/Foggy">GitHub Repository</a>
+  ·
+  <a href="https://github.com/N0CTURNEE/Foggy/issues">Report an Issue</a>
 </p>
