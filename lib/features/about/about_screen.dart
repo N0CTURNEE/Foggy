@@ -553,7 +553,7 @@ class _AboutScreenState extends State<AboutScreen> {
             ),
           ]),
           const SizedBox(height: 14),
-          Directionality(
+          const Directionality(
             textDirection: TextDirection.ltr,
             child: SizedBox(
               width: double.infinity,
