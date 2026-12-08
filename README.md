@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="assets/images/foggy-logo.png" alt="Foggy Logo" width="220"/>
+  <img src="foggy-logo.png" alt="Foggy Logo" width="220"/>
 </p>
 
 <h1 align="center">Foggy</h1>
