@@ -558,7 +558,7 @@ class _AboutScreenState extends State<AboutScreen> {
             child: SizedBox(
               width: double.infinity,
               child: Text(_creatorLink,
-                  style: const TextStyle(color: SX.cyan, fontSize: 12.5)),
+                  style: TextStyle(color: SX.cyan, fontSize: 12.5)),
             ),
           ),
           const SizedBox(height: 14),
