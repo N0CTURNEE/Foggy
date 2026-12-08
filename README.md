@@ -10,6 +10,7 @@
 
 <p align="center">
   A privacy-focused file encryption and decryption application built with Flutter.
+  <br/>
   Protect your files with modern authenticated encryption and keep your data under your control.
 </p>
 
@@ -114,20 +115,35 @@ Explore the Foggy interface and its main features.
 > Application screenshots will be added here.
 
 <p align="center">
-  <img src="screenshots/home.png" alt="Foggy Home Screen" width="240"/>
+  <a href="https://github.com/N0CTURNEE/Foggy/raw/main/screenshots/home.png">
+    <img src="screenshots/home.png" alt="Foggy Home Screen" width="240"/>
+  </a>
   &nbsp;&nbsp;
-  <img src="screenshots/encryption.png" alt="Foggy Encryption Screen" width="240"/>
+  <a href="https://github.com/N0CTURNEE/Foggy/raw/main/screenshots/encryption.png">
+    <img src="screenshots/encryption.png" alt="Foggy Encryption Screen" width="240"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="screenshots/decryption.png" alt="Foggy Decryption Screen" width="240"/>
+  <a href="https://github.com/N0CTURNEE/Foggy/raw/main/screenshots/decryption.png">
+    <img src="screenshots/decryption.png" alt="Foggy Decryption Screen" width="240"/>
+  </a>
   &nbsp;&nbsp;
-  <img src="screenshots/history.png" alt="Foggy History Screen" width="240"/>
+  <a href="https://github.com/N0CTURNEE/Foggy/raw/main/screenshots/history.png">
+    <img src="screenshots/history.png" alt="Foggy History Screen" width="240"/>
+  </a>
 </p>
 
 <p align="center">
   <sub>More application previews will be added in future updates.</sub>
 </p>
+
+**Screenshot links:**
+
+- [Foggy Home Screen](https://github.com/N0CTURNEE/Foggy/blob/main/screenshots/home.png) · [View image](https://github.com/N0CTURNEE/Foggy/raw/main/screenshots/home.png)
+- [Foggy Encryption Screen](https://github.com/N0CTURNEE/Foggy/blob/main/screenshots/encryption.png) · [View image](https://github.com/N0CTURNEE/Foggy/raw/main/screenshots/encryption.png)
+- [Foggy Decryption Screen](https://github.com/N0CTURNEE/Foggy/blob/main/screenshots/decryption.png) · [View image](https://github.com/N0CTURNEE/Foggy/raw/main/screenshots/decryption.png)
+- [Foggy History Screen](https://github.com/N0CTURNEE/Foggy/blob/main/screenshots/history.png) · [View image](https://github.com/N0CTURNEE/Foggy/raw/main/screenshots/history.png)
 
 ---
 
@@ -215,6 +231,7 @@ Foggy/
 ├── screenshots/
 │   └── Application screenshots
 │
+├── foggy-logo.png
 ├── .gitignore
 ├── pubspec.yaml
 ├── README.md
@@ -380,7 +397,7 @@ See the [LICENSE](LICENSE) file for more information.
 ---
 
 <p align="center">
-  <img src="assets/images/foggy-logo.png" alt="Foggy Logo" width="90"/>
+  <img src="foggy-logo.png" alt="Foggy Logo" width="90"/>
 </p>
 
 <h3 align="center">Foggy</h3>
